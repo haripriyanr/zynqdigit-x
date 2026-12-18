@@ -1,0 +1,13 @@
+dataset,model,n,correct,accuracy_pct,digit_0_pct,digit_1_pct,digit_2_pct,digit_3_pct,digit_4_pct,digit_5_pct,digit_6_pct,digit_7_pct,digit_8_pct,digit_9_pct
+MNIST test (idx),"int8 kernel (deployed, bit-exact)",10000,9656,96.56,98.37,98.68,96.03,96.44,97.25,96.97,97.29,95.53,94.87,94.05
+MNIST test (idx),float32,10000,9665,96.65,98.37,98.59,96.03,97.03,97.25,97.09,97.39,95.04,95.28,94.35
+MNIST test (idx),int8 round instead of truncate,10000,9655,96.55,98.37,98.59,95.83,96.63,97.25,96.97,97.39,94.84,95.59,93.95
+MNIST test (idx),int8 max-abs scale,10000,9659,96.59,98.37,98.59,96.03,96.83,97.05,96.75,97.39,95.04,95.28,94.45
+MNIST test (idx),int6 max-abs scale,10000,9660,96.6,98.57,98.5,96.03,97.13,97.56,97.09,97.08,94.75,95.59,93.66
+MNIST test (idx),int4 max-abs scale,10000,9546,95.46,96.94,97.71,94.57,96.34,95.11,96.52,97.49,93.48,93.22,93.16
+MNIST test (SD-card BMPs),"int8 kernel (deployed, bit-exact)",10000,9588,95.88,97.14,98.85,96.8,94.46,96.95,97.76,96.66,95.33,93.63,91.08
+MNIST test (SD-card BMPs),float32,10000,9611,96.11,97.65,98.77,96.8,94.85,97.25,97.76,96.66,95.53,94.25,91.48
+MNIST test (SD-card BMPs),int8 round instead of truncate,10000,9604,96.04,97.76,98.77,96.8,94.16,97.35,97.76,96.66,95.43,94.35,91.28
+MNIST test (SD-card BMPs),int8 max-abs scale,10000,9607,96.07,97.65,98.85,96.71,94.26,97.35,97.65,96.76,95.53,94.35,91.48
+MNIST test (SD-card BMPs),int6 max-abs scale,10000,9609,96.09,97.76,98.94,96.41,95.05,97.66,97.42,96.66,95.14,95.17,90.58
+MNIST test (SD-card BMPs),int4 max-abs scale,10000,9454,94.54,95.41,97.09,94.86,93.76,95.32,96.52,97.18,94.07,90.97,90.19
