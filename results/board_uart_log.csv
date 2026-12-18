@@ -1,0 +1,14 @@
+# Transcribed from the XCOM terminal log of the board run (docs/images/uart_test_suite_1.png, uart_test_suite_2.png).
+# Timestamps are the host terminal's receive times on 2026-04-08.
+event,time,digit,correct,total
+run_command_sent,11:48:42.499,,,
+digit_done,11:48:57.197,0,952,980
+digit_done,11:49:25.354,1,1122,1135
+digit_done,11:49:49.498,2,999,1032
+digit_done,11:50:12.225,3,954,1010
+digit_done,11:50:34.090,4,952,982
+digit_done,11:50:52.256,5,872,892
+digit_done,11:51:13.055,6,926,958
+digit_done,11:51:36.158,7,980,1028
+digit_done,11:51:57.615,8,912,974
+digit_done,11:52:20.710,9,919,1009
