@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+model/data/
+data/
+
+# Generated tool output (rebuild from the sources in hls/, vivado/, app/)
+*.jou
+*.log
+!results/reports/*.log
+.Xil/
+*.cache/
+*.gen/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.hw/
+_ide/
+build/
+.cache/
+compile_commands.json
+
+# Office temp files
+~$*
